@@ -1,0 +1,10 @@
+Package: test.rpkg
+Title: Test Package for Testing Purposes 
+Version: 0.0.1
+Authors@R: 
+    person("Adrian", "Waddell", , "adrian@waddell.ch", role = c("aut", "cre"))
+Description: This package is used solely for testing purposes by other packages and pipelines.
+License: GPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
